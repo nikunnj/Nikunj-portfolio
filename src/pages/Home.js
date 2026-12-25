@@ -1,64 +1,32 @@
-import { useState } from "react";
-import caseStudies from "../data/caseStudies.json";
-import projects from "../data/projects.json";
-import strategies from "../data/strategies.json";
+import { useEffect } from "react";
+import Hero from "../sections/Hero";
+import About from "../sections/About";
+import Projects from "../sections/Projects";
+import DecapSections from "../sections/DecapSections";
+import Exploring from "../sections/Exploring";
+import Experience from "../sections/Experience";
+import Ideas from "../sections/Ideas";
+import Initiatives from "../sections/Initiatives";
+import Skills from "../sections/Skills";
+import Contact from "../sections/Contact";
 
-const CATEGORIES = [
-  "All",
-  "Consumer Behaviour",
-  "Brand Strategy",
-  "Digital Marketing",
-  "Social Media",
-  "Business & Startups",
-  "Creativity",
-];
-
-const items = [
-  ...caseStudies.items.map((i) => ({ ...i, type: "Case Study", text: i.blurb })),
-  ...projects.items.map((i) => ({ ...i, type: "Project", text: i.blurb })),
-  ...strategies.items.map((i) => ({ ...i, type: "Strategy", text: i.summary })),
-];
-
-export default function DecapSections() {
-  const [active, setActive] = useState("All");
-  const shown = active === "All" ? items : items.filter((i) => i.category === active);
+export default function Home() {
+  useEffect(() => {
+    document.title = "Nikunj Mistri — Marketing & Business";
+  }, []);
 
   return (
-    <section id="case-studies" className="mx-auto max-w-6xl px-6 py-16">
-      <h2 className="text-4xl font-bold">Case Studies, Research & Projects</h2>
-      <div className="mt-8 flex flex-wrap gap-3">
-        {CATEGORIES.map((cat) => (
-          <button
-            key={cat}
-            onClick={() => setActive(cat)}
-            className={`rounded-full border px-5 py-2 text-sm transition ${
-              active === cat
-                ? "bg-white text-black border-white"
-                : "border-white/30 text-white hover:border-white"
-            }`}
-          >
-            {cat}
-          </button>
-        ))}
-      </div>
-      <div className="mt-10 grid gap-6 md:grid-cols-3">
-        {shown.map((item, index) => (
-          <article key={item.slug} className="rounded-3xl border border-white/10 bg-white/5 p-6">
-            {item.image && <img src={item.image} alt={item.title} className="mb-5 rounded-2xl" />}
-            <div className="flex items-center justify-between">
-              <span className="text-orange-400">{String(index + 1).padStart(2, "0")}</span>
-              <span className="text-xs uppercase tracking-widest opacity-60">{item.type}</span>
-            </div>
-            <h3 className="mt-4 text-2xl font-semibold">{item.title}</h3>
-            <p className="mt-2 text-xs uppercase tracking-widest opacity-60">{item.category}</p>
-            <p className="mt-4 opacity-80">{item.text}</p>
-            {item.results && <p className="mt-4 font-medium">{item.results}</p>}
-          </article>
-        ))}
-      </div>
-      {shown.length === 0 && (
-        <p className="mt-10 opacity-70">No {active} pieces yet — first one coming soon.</p>
-      )}
-    </section>
+    <main>
+      <Hero />
+      <About />
+      <Projects />
+      <DecapSections />
+      <Exploring />
+      <Experience />
+      <Ideas />
+      <Initiatives />
+      <Skills />
+      <Contact />
+    </main>
   );
-}
+}   
