@@ -55,13 +55,17 @@ export default function About() {
                         <Reveal delay={0.15}>
                             <div className="mt-10 flex flex-wrap gap-2.5">
                                 {about.interests.map((tag) => (
-                                    <span
-                                        key={tag}
-                                        data-testid="about-interest-chip"
-                                        className="rounded-full border border-[#111827]/15 bg-white px-4 py-2 text-sm font-semibold transition-all duration-300 hover:bg-[#1D4DFF] hover:text-white hover:border-[#1D4DFF] cursor-default"
-                                    >
-                                        {tag}
-                                    </span>
+                                   <button
+  key={tag}
+  data-testid="about-interest"
+  onClick={() => {
+    window.dispatchEvent(new CustomEvent("filter-category", { detail: tag }));
+    document.getElementById("case-studies")?.scrollIntoView({ behavior: "smooth" });
+  }}
+  className="rounded-full border border-black/20 px-5 py-2 transition hover:bg-[#1D4DFF] hover:text-white"
+>
+  {tag}
+</button>
                                 ))}
                             </div>
                         </Reveal>

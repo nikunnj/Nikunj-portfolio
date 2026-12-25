@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import caseStudies from "../data/caseStudies.json";
 import projects from "../data/projects.json";
 import strategies from "../data/strategies.json";
@@ -22,6 +22,11 @@ const items = [
 
 export default function DecapSections() {
   const [active, setActive] = useState("All");
+  useEffect(() => {
+  const handler = (e) => setActive(e.detail);
+  window.addEventListener("filter-category", handler);
+  return () => window.removeEventListener("filter-category", handler);
+}, []);
   const shown = active === "All" ? items : items.filter((i) => i.category === active);
 
   return (
