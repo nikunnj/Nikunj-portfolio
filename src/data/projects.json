@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "title": "I Will Try Everything",
+      "slug": "i-will-try-everything",
+      "category": "YouTube Series",
+      "blurb": "Trying different jobs and experiences — barista, stage performance, poem, Uber driver — and sharing people's stories."
+    },
+    {
+      "title": "Premium Audience Building on Instagram",
+      "slug": "premium-audience-instagram",
+      "category": "Social Media",
+      "blurb": "Building a privileged, SoBo-type audience with clean cafe, bookstore and art-gallery content."
+    }
+  ]
+}

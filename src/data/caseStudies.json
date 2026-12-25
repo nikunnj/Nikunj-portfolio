@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "title": "Mini Vlog 1: Masti Rukni Nahi Chahiye",
+      "slug": "mini-vlog-1-art-cafe",
+      "category": "Social Media Marketing",
+      "tagline": "People + place + small story",
+      "blurb": "Art-cafe reel with friends painting and coffee. 2,028 views, 63 likes, 11 comments, 18 shares.",
+      "challenge": "Solo aesthetic reels were underperforming and not getting comments or shares.",
+      "strategy": "Film real friends, real laughter, tagged people, and a comment prompt. Hook in first frame, payoff early.",
+      "results": "2,028 views, 63 likes, 18 shares — best recent reel."
+    },
+    {
+      "title": "Me Pretending, Part 2",
+      "slug": "me-pretending-part-2",
+      "category": "Content Strategy",
+      "tagline": "Relatable humour, premium setting",
+      "blurb": "Bookstore carousel built on pretending to understand art and books.",
+      "challenge": "Carousel content needed saves and likes, not just views.",
+      "strategy": "Premium bookstore visuals with short, relatable English/Hinglish captions.",
+      "results": "1,404 views, 88 likes — highest recent likes."
+    },
+    {
+      "title": "Portfolio Website at Zero Monthly Cost",
+      "slug": "portfolio-zero-cost",
+      "category": "Digital Marketing",
+      "tagline": "Emergent to VS Code to Netlify",
+      "blurb": "Rebuilt portfolio manually, deployed free on Netlify with own domain.",
+      "challenge": "Website builder wanted monthly payment for publishing and export.",
+      "strategy": "Copy frontend file by file, GitHub for code, Netlify free hosting, DigitalPlat free domain.",
+      "results": "Live at nikunjportfolio.dpdns.org, ₹0/month."
+    }
+  ]
+}
