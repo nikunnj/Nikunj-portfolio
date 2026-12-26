@@ -21,7 +21,7 @@ export default function Services() {
       <div id="free-audit" className="border rounded-2xl p-6">
         <h3 className="text-2xl font-bold mb-2">Free Social Media Audit</h3>
         <p className="mb-6">Profile, content, hooks, posting and competitors — clear next steps in 48 hours.</p>
-        <form name="free-audit" method="POST" data-netlify="true" className="grid md:grid-cols-2 gap-4">
+        <form name="free-audit" method="POST" data-netlify="true" className="grid md:grid-cols-2 gap-4 text-black">
           <input type="hidden" name="form-name" value="free-audit" />
           <input name="name" required placeholder="Your name" className="border rounded-lg p-3" />
           <input name="business" placeholder="Business name" className="border rounded-lg p-3" />
