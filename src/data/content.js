@@ -557,4 +557,6 @@ export const nav = [
     { label: "Exploring", hash: "exploring" },
     { label: "Experience", hash: "experience" },
     { label: "Ideas", hash: "ideas" },
+    { label: "Services", hash: "services" },
+{ label: "Free Audit", hash: "free-audit" },
 ];

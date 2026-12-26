@@ -9,7 +9,7 @@ import Ideas from "../sections/Ideas";
 import Initiatives from "../sections/Initiatives";
 import Skills from "../sections/Skills";
 import Contact from "../sections/Contact";
-
+import Services from "../sections/Services";
 export default function Home() {
   useEffect(() => {
     document.title = "Nikunj Mistri — Marketing & Business";
@@ -26,6 +26,7 @@ export default function Home() {
       <Ideas />
       <Initiatives />
       <Skills />
+      <Services />
       <Contact />
     </main>
   );
