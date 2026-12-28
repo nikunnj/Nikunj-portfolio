@@ -59,6 +59,15 @@ export default function DecapSections() {
             <p className="mt-2 text-xs uppercase tracking-widest opacity-60">{item.category}</p>
             <p className="mt-4 opacity-80">{item.text}</p>
             {item.results && <p className="mt-4 font-medium">{item.results}</p>}
+            {item.body && (
+  <details className="mt-4">
+    <summary className="cursor-pointer font-medium">Read full post</summary>
+    <div className="mt-4 space-y-4 whitespace-pre-line opacity-90 leading-relaxed">{item.body}</div>
+  </details>
+)}
+{item.link && (
+  <a href={item.link} target="_blank" rel="noreferrer" className="mt-4 inline-block underline">Open post ↗</a>
+)}
           </article>
         ))}
       </div>

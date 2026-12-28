@@ -26,6 +26,8 @@ collections:
               - { label: "Challenge", name: "challenge", widget: "text", required: false }
               - { label: "Strategy", name: "strategy", widget: "text", required: false }
               - { label: "Results", name: "results", widget: "text", required: false }
+              - { label: "Body", name: "body", widget: "markdown", required: false }
+            - { label: "Link", name: "link", widget: "string", required: false }
   - name: "projects"
     label: "Projects"
     files:
@@ -41,6 +43,7 @@ collections:
               - { label: "Slug", name: "slug", widget: "string" }
               - { label: "Category", name: "category", widget: "string" }
               - { label: "Description", name: "blurb", widget: "text" }
+              - { label: "Body", name: "body", widget: "markdown", required: false }
               - { label: "Image", name: "image", widget: "image", required: false }
               - { label: "Link", name: "link", widget: "string", required: false }
   - name: "strategies"
@@ -60,3 +63,20 @@ collections:
               - { label: "Summary", name: "summary", widget: "text" }
               - { label: "Body", name: "body", widget: "markdown", required: false }
               - { label: "Image", name: "image", widget: "image", required: false }
+              - name: "featured"
+    label: "Featured Posts"
+    files:
+      - name: "featured"
+        label: "Featured Posts"
+        file: "src/data/featured.json"
+        fields:
+          - label: "Featured Posts"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Platform", name: "platform", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+              - { label: "Image", name: "image", widget: "image", required: false }
+              - { label: "Stats", name: "stats", widget: "string", required: false }
+              - { label: "Caption", name: "caption", widget: "text", required: false }
